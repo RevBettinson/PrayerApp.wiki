@@ -1,8 +1,10 @@
-Welcome to the PrayerApp wiki!
+== Welcome to the PrayerApp wiki!==
 
-[[FAQ]]
-[[ToDo]]
 
+* [[FAQ | Frequently Asked Questions]]
+* [[ToDo| The To-Do List, including known bugs]]
+
+=== Rough Installation Guide ===
 
 To Install the app:
 
