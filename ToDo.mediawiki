@@ -1,0 +1,30 @@
+==Welcome to the (Unofficial) Church In Wales App==
+
+This app is currently under heavy development. This means that things may change,
+break, or randomly stop working. Please always check for the latest version before
+posting a bug report. Please also check the 'known bugs' (below) to see if it's something
+we are already working on.
+
+Nid yw yr tudelen hwn yn ddwy-iethog gan fy mod i'n ddiog.
+
+===Known Bugs===
+
+* There are no Sunday Lectionary Readings
+* Sometimes the Prayer list will appear blank, and needs to be chosen again
+* Evening Pray Fragment Retains "Morning Prayer" name
+* Nid yw popeth yn cael ei cyfieithu yn iawn<
+
+===Items Added for Beta Release===
+
+* New Drawer Layout to make navigation easy
+* A (test) version of the Church In Wales Lectionary
+* Evening Prayer and Morning Prayer now available
+* Lectionary page to show today's Morning and Evening Prayer readings
+* This 'Todo' page
+* Lectionary page now properly titled.
+
+===Credits ===
+
+This app was written by Phil Bettinson. All rights/copyright reserved.
+
+
