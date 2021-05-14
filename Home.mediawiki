@@ -1,6 +1,7 @@
 Welcome to the PrayerApp wiki!
 
 [[FAQ]]
+[[ToDo]]
 
 
 To Install the app:
