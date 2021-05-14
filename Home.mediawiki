@@ -1,5 +1,8 @@
 Welcome to the PrayerApp wiki!
 
+[[FAQ]]
+
+
 To Install the app:
 
 Download the latest version from "Releases" in the side bar.
