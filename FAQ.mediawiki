@@ -1,0 +1,10 @@
+==Frequently Asked Questions==
+
+Here is a list of Frequently Asked Questions, where we try to answer the most often-asked queries. 
+
+===When is the IOS Version coming out?===
+
+While the IOS version is on the list of things that I would like to produce, it is no longer as 'simple' as it once was. Indeed, building for ios will need me to have access to an iPhone, and perhaps even a Mac itself (or at least, a MacOs licence, if I can get it to run in a VM). 
+
+It will also need to be rewritten. While much of the code can be repurposed, much of the UI (User Interface) will have to be written from scratch. This all takes time. At the moment, it is looking increasingly unlikely that that is going to happen anytime this year - unless someone decides to donate the hardware. 
+
